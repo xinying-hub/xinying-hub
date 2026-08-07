@@ -1,4 +1,9 @@
-## Hi there 👋
+Hi 👋
+
+I'm Xinying, a high schooler passionate about machine learning, electrical engineering, and biology!
+
+* Languages I know: .java, .py, .cpp, .html, .css
+* Currently learning about ml algorithms and dabbling in hardware!
 
 <!--
 **xinying-hub/xinying-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

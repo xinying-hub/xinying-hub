@@ -2,7 +2,7 @@ Hi 👋
 
 I'm Xinying, a high schooler passionate about machine learning, electrical engineering, and biology!
 
-* Languages I know: .java, .py, .cpp, .html, .css
+* Languages I know: `.java`, `.py`, `.cpp`, `.html`, `.css`
 * Currently learning about ml algorithms and dabbling in hardware!
 
 <!--
